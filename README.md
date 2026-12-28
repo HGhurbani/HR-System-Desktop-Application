@@ -4,7 +4,7 @@ A desktop HR app in Arabic for a small company. It keeps employees, attendance, 
 
 ## What it covers
 
-| | Area | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Area | What it does |
 | --- | --- | --- |
 | <img src=".github/assets/icons/people.svg" width="22" alt=""> | **Employees** | Add, edit, search and export employee records |
 | <img src=".github/assets/icons/shift.svg" width="22" alt=""> | **Attendance** | Check-in and check-out, working hours and a daily report |
