@@ -1,125 +1,45 @@
-# HR System (Desktop Application)
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="HR Desktop: employees, attendance, leave and salaries in Arabic"></picture>
 
-A professional Human Resources Management desktop application built with **Python**, **Tkinter**, and **SQLite**.  
-The system provides an Arabic RTL-friendly interface for managing employees, attendance, leaves, payroll, and reports.
+A desktop HR app in Arabic for a small company. It keeps employees, attendance, leave and salaries in one local file, with no server to set up.
 
----
+## What it covers
 
-## ✨ Key Features
+| | Area | What it does |
+| --- | --- | --- |
+| <img src=".github/assets/icons/people.svg" width="22" alt=""> | **Employees** | Add, edit, search and export employee records |
+| <img src=".github/assets/icons/shift.svg" width="22" alt=""> | **Attendance** | Check-in and check-out, working hours and a daily report |
+| <img src=".github/assets/icons/leave.svg" width="22" alt=""> | **Leave** | Requests, approval or rejection, and leave statistics |
+| <img src=".github/assets/icons/money.svg" width="22" alt=""> | **Salaries** | Basic pay, bonuses, deductions and net pay |
+| <img src=".github/assets/icons/report.svg" width="22" alt=""> | **Reports** | Employee, attendance, leave and salary reports exported to CSV |
+| <img src=".github/assets/icons/settings.svg" width="22" alt=""> | **Settings** | Administrator accounts and database tools |
 
-- **Secure login flow** with hashed admin passwords.
-- **Employee management**:
-  - Add, edit, search, and delete employee records.
-  - Track profile details (department, status, contact info, nationality, profession, etc.).
-- **Attendance tracking**:
-  - Check-in / check-out records.
-  - Daily attendance reporting and status summaries.
-- **Leave management**:
-  - Register and monitor leave requests.
-- **Payroll management**:
-  - Store monthly salary details (basic salary, bonuses, deductions, net salary).
-  - Prevent duplicate salary entries for the same employee/month/year.
-- **Reporting tools** for HR visibility and operations.
-- **Database initialization and upgrade utilities** to support evolving schema.
-- **Arabic-first UI enhancements** (RTL alignment and font defaults).
+## How a working day is recorded
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/flow-dark.svg"><img src=".github/assets/flow-light.svg" width="100%" alt="How a working day is recorded: check-in and check-out, hours, daily report, CSV file"></picture>
 
-## 🧱 Tech Stack
+## Built with
 
-- **Language:** Python 3
-- **GUI:** Tkinter / ttk
-- **Database:** SQLite3
-- **Data files:** Local `.db` file (no external DB server required)
+Python 3, Tkinter and SQLite. It uses the Python standard library only.
 
----
-
-## 📁 Project Structure
-
-```text
-HR_System/
-├── main.py        # Main GUI application (login + HR modules)
-├── database.py    # DB initialization, safe connection, and schema upgrades
-├── hr_system.db   # SQLite database file (generated/used at runtime)
-└── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-### 1) Prerequisites
-
-- Python **3.8+** (recommended)
-- Tkinter available in your Python distribution
-
-### 2) Clone the repository
-
-```bash
-git clone <your-repo-url>
-cd HR_System
-```
-
-### 3) Run the application
+## Run it
 
 ```bash
 python main.py
 ```
 
-> On first run, the app initializes database tables automatically if needed.
+The app creates its database on the first run, with the user `admin` and the password `admin`. Change that password in Settings before you add real data.
 
----
+## Project layout
 
-## 🔐 Default Login
+```text
+main.py       sign-in window and all HR screens
+database.py   database creation and upgrades
+```
 
-The app creates a default admin account when no admin user exists:
+## Not finished yet
 
-- **Username:** `admin`
-- **Password:** `admin`
+Printing payslips has a button but no logic behind it.
 
-⚠️ For production usage, change default credentials immediately.
+## Licence
 
----
-
-## 🗄️ Database Notes
-
-- Main DB file: `hr_system.db`
-- Corruption fallback/backup pattern may generate: `hr_system.db.corrupt`
-- The app contains schema upgrade logic to keep older databases compatible with newer fields.
-
----
-
-## 📌 Usage Overview
-
-After login, you can navigate tabs/modules such as:
-
-1. **Employees** – maintain employee records.
-2. **Attendance** – register in/out times and view daily summaries.
-3. **Leaves** – manage leave entries.
-4. **Salaries** – calculate/store monthly payroll details.
-5. **Reports** – export and review HR insights.
-6. **Settings** – administrative/system options.
-
----
-
-## 🛠️ Development Tips
-
-- Keep database-related changes centralized in `database.py`.
-- Maintain consistency between DB schema and UI field mappings in `main.py`.
-- Use UTF-8 encoding for full Arabic text support.
-
----
-
-## 📄 License
-
-Add your preferred license here (MIT, Apache-2.0, proprietary, etc.).
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-- Open an issue for bug reports or feature requests.
-- Submit a pull request with a clear description and testing notes.
-
+No open-source licence. The code is published for viewing, so please ask before you reuse it.

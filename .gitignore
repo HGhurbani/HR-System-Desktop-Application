@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# Created by the app on the first run
+hr_system.db
+hr_system.db.corrupt
